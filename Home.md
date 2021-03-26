@@ -4,4 +4,4 @@ Welcome to the datartathon.github.io wiki!
 
 ## Checklist
 
-[ ] Check if *@datartathon.com emails work. 
+1. Check if *@datartathon.com emails work. 
